@@ -1,3 +1,3 @@
-console.log("Hello World");
-
-console.error("Error");
+const myName = "Olga";
+console.log(`Hello ${myName}`);
+console.log(myName);
